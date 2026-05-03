@@ -1,0 +1,5 @@
+# Lesson 01 adds whoami.yml.
+# Lesson 05 adds ci-pr.yml + _reusable-snowflake-build.yml.
+# Lesson 06 adds cd-dev.yml (with concurrency cancellation), cd-acc.yml, cd-prod.yml.
+# Lesson 07 adds hotfix-prod.yml (tag-triggered).
+# Lesson 08 adds rollback-prod.yml.

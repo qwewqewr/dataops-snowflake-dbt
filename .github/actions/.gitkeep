@@ -1,0 +1,2 @@
+# Lesson 02 adds snow-deploy/ composite action (wraps snow sql -f --variable).
+# Lesson 05 adds post-pr-comment/ composite action.

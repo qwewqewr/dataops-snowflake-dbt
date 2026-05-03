@@ -1,0 +1,5 @@
+# Lesson 01 adds 001_warehouse.sql, 002_role.sql, 003_databases.sql.
+# Lesson 02 adds 004_schemas.sql, 005_grants.sql, 006_streams.sql,
+#   007_tasks.sql, 008_masking.sql, 009_internal_stage.sql, 010_audit_table.sql.
+# Each file uses CREATE OR ALTER (where supported) or CREATE IF NOT EXISTS + ALTER
+# patterns, with &{ENV} template variables substituted at deploy time.

@@ -1,0 +1,4 @@
+# This file is fleshed out in lesson 01. Lesson 00 leaves it as a placeholder
+# so the repo skeleton is complete and the validation pytest passes.
+# Will become a target -> vars map for snow sql -f --variable consumption.
+project_name: snowflake_lab

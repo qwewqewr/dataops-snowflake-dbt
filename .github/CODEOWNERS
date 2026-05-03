@@ -1,0 +1,11 @@
+# Default owners for everything in the repo
+*       @qwewqewr
+
+# Snowflake DDL changes require infra review
+/snowflake/   @qwewqewr
+
+# dbt changes require analytics review
+/dbt/   @qwewqewr
+
+# Workflow changes require both
+/.github/   @qwewqewr

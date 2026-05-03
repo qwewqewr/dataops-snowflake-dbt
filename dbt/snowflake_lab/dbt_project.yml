@@ -1,0 +1,51 @@
+name: 'snowflake_lab'
+version: '1.0.0'
+config-version: 2
+require-dbt-version: ">=1.10.0"
+profile: 'snowflake_lab'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+vars:
+  # Filled in by leesso 03; placeholders kept here
+  data_retention_days: 7
+
+models:
+  snowflake_lab:
+    +materialized: view
+    +meta:
+      owner: "data-platform"
+    bronze:
+      +schema: BRONZE
+      +materialized: table
+    silver:
+      +schema: SILVER
+      +materialized: table
+    gold:
+      +schema: GOLD
+      +materialized: table
+
+snapshots:
+  snowflake_lab:
+    +target_schema: SILVER
+    +strategy: check
+    +invalidate_hard_deletes: True
+
+# Run hooks left empty here; lesson 04 fills on-run-eend with the audit MERGE
+on-run-end: []
+
+# Test config: store failures globally so every test that fails persists rows.
+# Schema for failure tables is per-target, set by generate_schema_name in lesson 03.
+tests:
+  +store_failures: true
+  +severity: error

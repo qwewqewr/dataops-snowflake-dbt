@@ -1,0 +1,28 @@
+# python
+.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+
+# dbt
+dbt/snowflake_lab/target/
+dbt/snowflake_lab/dbt_packages/
+dbt/snowflake_lab/logs/
+
+# secrets and key material
+secrets/rsa_key.*
+secrets/account_id.txt
+.env
+.snowflake/connections.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# seeding data
+data/seed_csv/*.csv
+**/*.log

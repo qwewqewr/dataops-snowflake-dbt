@@ -1,0 +1,5 @@
+# Lesson 00 adds test_skeleton.py (Phase 6).
+# Lesson 03+ add test_bronze.py, test_silver.py, test_gold.py.
+# Lesson 06 adds test_promotion.py.
+# Lesson 07 adds test_hotfix.py (slow, default-skipped).
+# Lesson 08 adds test_capstone.py (slow, default-skipped).

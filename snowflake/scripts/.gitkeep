@@ -1,0 +1,2 @@
+# Lesson 01 adds deploy.sh (loops over snowflake/sql/*.sql in order, calls snow sql -f --variable).
+# Lesson 05 adds render_diff.py (Jinja-renders templates and diffs against last-prod-deployed SHA).

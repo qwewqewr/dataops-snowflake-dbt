@@ -1,0 +1,11 @@
+default_connection_name = "lab_local"
+
+[connections.lab_local]
+account = "REPLACE_WITH_YOUR_ACCOUNT_ID"   # e.g. "DGLBTHA-TD85737" — same value as in Chapter-2 lesson 00
+user = "lab_admin"
+role = "ACCOUNTADMIN"
+warehouse = "LAB_WH"
+database = "LAB_DB"
+schema = "PUBLIC"
+authenticator = "SNOWFLAKE_JWT"
+private_key_file = "REPLACE_WITH_ABSOLUTE_PATH_TO/secrets/rsa_key.p8"
